@@ -70,14 +70,3 @@
   summary: TUI-based battery and energy monitor
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: jolt
-  binname: jolt
-  visiblename: jolt
-  version: 1.2.0
-  origversion: 1.2.0-3
-  status: newest
-  summary: TUI-based battery and energy monitor
-  licenses:
-    - MIT
