@@ -38,22 +38,22 @@ Total: **19,061** lines of code across **135** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 580 · **Forks**: 16 · **Open issues**: 46 · **Contributors**: 6
+- **Stars**: 581 · **Forks**: 16 · **Open issues**: 47 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 150 · **Open PRs**: 15 · **Closed issues**: 38 · **Open issues**: 8 · **Commits**: 250
+- **Releases**: 15 · **Merged PRs**: 150 · **Open PRs**: 15 · **Closed issues**: 38 · **Open issues**: 9 · **Commits**: 250
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last180d | 2026-06-23 | 0 | 11 | 12 | 0 | 2 | 13 |
-| 360d | 2025-12-25 | 15 | 150 | 15 | 38 | 8 | 247 |
-| last720d | 2024-12-30 | 15 | 150 | 15 | 38 | 8 | 250 |
+| 30d | 2026-11-21 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 2 | 0 | 2 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last180d | 2026-06-24 | 0 | 11 | 12 | 0 | 3 | 13 |
+| 360d | 2025-12-26 | 15 | 150 | 15 | 38 | 9 | 247 |
+| last720d | 2024-12-31 | 15 | 150 | 15 | 38 | 9 | 250 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for jolt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:09:46Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:47:06Z._
