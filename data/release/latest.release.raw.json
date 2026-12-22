@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7221664,
       "digest": "sha256:1a2023e602c46defe4c52ce21e4a5459d225787cddfc0686950bb56a7420fcc4",
-      "download_count": 43,
+      "download_count": 44,
       "created_at": "2026-02-09T17:51:51Z",
       "updated_at": "2026-02-09T17:51:52Z",
       "browser_download_url": "https://github.com/jordond/jolt/releases/download/1.2.0/jolt-1.2.0-aarch64-unknown-linux-musl"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:e6135c2a6330f623ee2c01300525e8f078270d2aa3c5cf18ccb3fbc2b125d907",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-02-09T17:51:51Z",
       "updated_at": "2026-02-09T17:51:52Z",
       "browser_download_url": "https://github.com/jordond/jolt/releases/download/1.2.0/jolt-1.2.0-aarch64-unknown-linux-musl.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3544806,
       "digest": "sha256:51617a447e768d4b0692f63dd33d4d8bc68e95c535c8e46341de962adeef8324",
-      "download_count": 909,
+      "download_count": 911,
       "created_at": "2026-02-09T17:51:20Z",
       "updated_at": "2026-02-09T17:51:20Z",
       "browser_download_url": "https://github.com/jordond/jolt/releases/download/1.2.0/jolt-1.2.0-darwin-arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 4000614,
       "digest": "sha256:941a1b79b078f4d522622ae1329fb86723be7d7a84d1786ea5b917744dd0b1a4",
-      "download_count": 505,
+      "download_count": 509,
       "created_at": "2026-02-09T17:51:57Z",
       "updated_at": "2026-02-09T17:51:58Z",
       "browser_download_url": "https://github.com/jordond/jolt/releases/download/1.2.0/jolt-1.2.0-linux-amd64.tar.gz"
