@@ -70,3 +70,15 @@
   summary: TUI-based battery and energy monitor
   licenses:
     - MIT
+- repo: vaur
+  srcname: jolt-git
+  binname: jolt-git
+  visiblename: jolt-git
+  version: 1.2.0.r33.g7784131
+  origversion: 1.2.0.r33.g7784131-1
+  status: rolling
+  summary: TUI-based battery and energy monitor.
+  maintainers:
+    - anelgarhy@aur
+  licenses:
+    - MIT
